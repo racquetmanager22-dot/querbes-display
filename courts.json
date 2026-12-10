@@ -1,24 +1,15 @@
 {
- "updated": "2026-12-10T08:20:52",
+ "updated": "2026-12-10T09:04:54",
  "date": "2026-12-10",
  "bookings": [
   {
    "court": "QClay #1",
    "start": "08:00",
-   "end": "10:00",
-   "kind": "play",
-   "title": "2 Hr Doubles",
-   "players": "Bill H., Christie P., Glenda M., Patty H.",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #1",
-   "start": "10:00",
-   "end": "11:30",
-   "kind": "league",
-   "title": "Women's Doubles Day League",
+   "end": "09:00",
+   "kind": "lesson",
+   "title": "Private Lesson",
    "players": "",
-   "coaches": "M. Pereira, J. Mendez"
+   "coaches": "EC"
   },
   {
    "court": "QClay #1",
@@ -34,7 +25,7 @@
    "start": "16:30",
    "end": "18:00",
    "kind": "clinic",
-   "title": "Youth Clinics Trailblazers Aces/Tournament",
+   "title": "Youth Clinics",
    "players": "",
    "coaches": "M. Pereira"
   },
@@ -43,27 +34,9 @@
    "start": "18:00",
    "end": "19:30",
    "kind": "league",
-   "title": "Women's Doubles Winter League",
-   "players": "",
-   "coaches": "J. Mendez"
-  },
-  {
-   "court": "QClay #1",
-   "start": "19:30",
-   "end": "21:00",
-   "kind": "league",
-   "title": "Winter League",
+   "title": "Adult Winter League Mixed Doubles",
    "players": "",
    "coaches": ""
-  },
-  {
-   "court": "QClay #2",
-   "start": "10:00",
-   "end": "11:30",
-   "kind": "league",
-   "title": "Women's Doubles Day League",
-   "players": "",
-   "coaches": "M. Pereira, J. Mendez"
   },
   {
    "court": "QClay #2",
@@ -79,56 +52,47 @@
    "start": "18:00",
    "end": "19:30",
    "kind": "league",
-   "title": "Women's Doubles Winter League",
+   "title": "Adult Winter League Mixed Doubles",
    "players": "",
-   "coaches": "J. Mendez"
+   "coaches": ""
   },
   {
    "court": "QClay #3",
-   "start": "10:00",
-   "end": "11:30",
+   "start": "13:00",
+   "end": "16:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #3",
+   "start": "18:00",
+   "end": "19:30",
    "kind": "league",
-   "title": "Women's Doubles Day League",
+   "title": "Adult Winter League Mixed Doubles",
    "players": "",
-   "coaches": "M. Pereira, J. Mendez"
+   "coaches": ""
   },
   {
    "court": "QClay #3",
-   "start": "11:30",
-   "end": "13:00",
+   "start": "19:30",
+   "end": "21:00",
+   "kind": "play",
+   "title": "2 Hr Doubles",
+   "players": "Mark G.",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #4",
+   "start": "08:30",
+   "end": "10:30",
    "kind": "play",
    "title": "2 Hr Singles",
    "players": "Johnny W., Buddy W.",
    "coaches": ""
   },
   {
-   "court": "QClay #3",
-   "start": "13:00",
-   "end": "16:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #3",
-   "start": "18:00",
-   "end": "19:30",
-   "kind": "league",
-   "title": "Women's Doubles Winter League",
-   "players": "",
-   "coaches": "J. Mendez"
-  },
-  {
-   "court": "QClay #4",
-   "start": "10:00",
-   "end": "12:00",
-   "kind": "play",
-   "title": "Tennis",
-   "players": "Stacy H.",
-   "coaches": ""
-  },
-  {
    "court": "QClay #4",
    "start": "13:00",
    "end": "16:00",
@@ -142,17 +106,17 @@
    "start": "18:00",
    "end": "19:30",
    "kind": "league",
-   "title": "Women's Doubles Winter League",
+   "title": "Adult Winter League Mixed Doubles",
    "players": "",
-   "coaches": "J. Mendez"
+   "coaches": ""
   },
   {
-   "court": "QClay #5",
-   "start": "10:00",
-   "end": "12:00",
+   "court": "QClay #4",
+   "start": "19:30",
+   "end": "21:00",
    "kind": "play",
-   "title": "Tennis",
-   "players": "Stacy H.",
+   "title": "2 Hr Doubles",
+   "players": "Mark G.",
    "coaches": ""
   },
   {
@@ -169,17 +133,17 @@
    "start": "18:00",
    "end": "19:30",
    "kind": "league",
-   "title": "Women's Doubles Winter League",
+   "title": "Adult Winter League Mixed Doubles",
    "players": "",
-   "coaches": "J. Mendez"
+   "coaches": ""
   },
   {
-   "court": "QClay #6",
-   "start": "10:00",
-   "end": "12:00",
+   "court": "QClay #5",
+   "start": "19:30",
+   "end": "21:00",
    "kind": "play",
-   "title": "Tennis",
-   "players": "Stacy H.",
+   "title": "2 Hr Doubles",
+   "players": "Mark G.",
    "coaches": ""
   },
   {
@@ -196,27 +160,27 @@
    "start": "18:00",
    "end": "19:30",
    "kind": "league",
-   "title": "Women's Doubles Winter League",
+   "title": "Adult Winter League Mixed Doubles",
    "players": "",
-   "coaches": "J. Mendez"
+   "coaches": ""
+  },
+  {
+   "court": "QClay #6",
+   "start": "19:30",
+   "end": "21:00",
+   "kind": "play",
+   "title": "2 Hr Doubles",
+   "players": "Mark G.",
+   "coaches": ""
   },
   {
    "court": "QHard #7",
    "start": "08:30",
    "end": "10:00",
    "kind": "clinic",
-   "title": "RMS Drop In Clinics - Mornings",
+   "title": "Adult Drop-In Clinic Mornings",
    "players": "",
    "coaches": "M. Pereira +2"
-  },
-  {
-   "court": "QHard #7",
-   "start": "10:00",
-   "end": "11:30",
-   "kind": "league",
-   "title": "Women's Doubles Day League",
-   "players": "",
-   "coaches": "M. Pereira, J. Mendez"
   },
   {
    "court": "QHard #7",
@@ -229,46 +193,46 @@
   },
   {
    "court": "QHard #7",
-   "start": "16:00",
-   "end": "17:00",
+   "start": "17:00",
+   "end": "17:30",
    "kind": "lesson",
    "title": "Private Lesson",
-   "players": "Sean G.",
-   "coaches": "C. Guinn"
+   "players": "Nithya K.",
+   "coaches": "JG"
   },
   {
    "court": "QHard #7",
    "start": "18:00",
    "end": "19:30",
-   "kind": "other",
-   "title": "Tennis Drop In",
-   "players": "",
-   "coaches": ""
+   "kind": "clinic",
+   "title": "Clinic Two On One - 3.0",
+   "players": "Jeff G.",
+   "coaches": "JG"
   },
   {
-   "court": "QHard #8",
-   "start": "10:00",
-   "end": "11:30",
-   "kind": "league",
-   "title": "Women's Doubles Day League",
+   "court": "QHard #7",
+   "start": "19:30",
+   "end": "20:30",
+   "kind": "lesson",
+   "title": "Private Lesson",
    "players": "",
-   "coaches": "M. Pereira, J. Mendez"
+   "coaches": "SN"
   },
   {
    "court": "QHard #8",
    "start": "16:00",
    "end": "18:00",
-   "kind": "lesson",
-   "title": "Private Lesson",
-   "players": "",
-   "coaches": "J. Jimmenez"
+   "kind": "play",
+   "title": "2 Hr Singles",
+   "players": "Austin H.",
+   "coaches": ""
   },
   {
    "court": "QHard #8",
    "start": "18:00",
    "end": "19:30",
    "kind": "clinic",
-   "title": "RMS Drop-in Clinics Evening",
+   "title": "Adult Drop-In Clinic Evening",
    "players": "",
    "coaches": "M. Pereira +2"
   },
@@ -310,75 +274,57 @@
   },
   {
    "court": "QHard #9",
-   "start": "16:30",
-   "end": "18:00",
-   "kind": "clinic",
-   "title": "Youth Clinics Trailblazers Aces/Tournament",
-   "players": "",
-   "coaches": "M. Pereira"
-  },
-  {
-   "court": "QHard #9",
-   "start": "18:00",
-   "end": "19:30",
-   "kind": "league",
-   "title": "Women's Doubles Winter League",
-   "players": "",
-   "coaches": "J. Mendez"
-  },
-  {
-   "court": "QHard #9",
-   "start": "19:30",
-   "end": "21:00",
-   "kind": "play",
-   "title": "2 Hr Singles",
-   "players": "Parker S., Rahul S.",
-   "coaches": ""
-  },
-  {
-   "court": "QHard #10",
-   "start": "10:00",
-   "end": "11:30",
-   "kind": "league",
-   "title": "Women's Doubles Day League",
-   "players": "",
-   "coaches": "M. Pereira, J. Mendez"
-  },
-  {
-   "court": "QHard #10",
-   "start": "16:30",
-   "end": "18:00",
-   "kind": "clinic",
-   "title": "Youth Clinics Trailblazers Aces/Tournament",
-   "players": "",
-   "coaches": "M. Pereira"
-  },
-  {
-   "court": "QHard #10",
-   "start": "18:00",
-   "end": "19:30",
-   "kind": "league",
-   "title": "Women's Doubles Winter League",
-   "players": "",
-   "coaches": "J. Mendez"
-  },
-  {
-   "court": "QHard #11",
-   "start": "08:00",
-   "end": "11:00",
-   "kind": "lesson",
-   "title": "Private Lesson",
-   "players": "",
-   "coaches": "J. Jimmenez"
-  },
-  {
-   "court": "QHard #11",
-   "start": "11:00",
-   "end": "12:00",
+   "start": "15:00",
+   "end": "16:00",
    "kind": "lesson",
    "title": "Private Lesson",
    "players": "",
    "coaches": "SN"
+  },
+  {
+   "court": "QHard #9",
+   "start": "16:30",
+   "end": "18:00",
+   "kind": "clinic",
+   "title": "Youth Clinics",
+   "players": "",
+   "coaches": "M. Pereira"
+  },
+  {
+   "court": "QHard #9",
+   "start": "18:00",
+   "end": "20:00",
+   "kind": "play",
+   "title": "2 Hr Singles",
+   "players": "Lacie C., Martha S.",
+   "coaches": ""
+  },
+  {
+   "court": "QHard #10",
+   "start": "16:30",
+   "end": "18:00",
+   "kind": "clinic",
+   "title": "Youth Clinics",
+   "players": "",
+   "coaches": "M. Pereira"
+  },
+  {
+   "court": "QHard #10",
+   "start": "18:00",
+   "end": "20:00",
+   "kind": "play",
+   "title": "Tennis",
+   "players": "Matthew G.",
+   "coaches": ""
+  },
+  {
+   "court": "QHard #11",
+   "start": "08:00",
+   "end": "10:00",
+   "kind": "lesson",
+   "title": "Private Lesson",
+   "players": "",
+   "coaches": "J. Jimmenez"
   },
   {
    "court": "QHard #11",
@@ -421,17 +367,8 @@
    "start": "17:00",
    "end": "19:00",
    "kind": "play",
-   "title": "Pickleball",
-   "players": "Susan C.",
-   "coaches": ""
-  },
-  {
-   "court": "QPB #1",
-   "start": "19:00",
-   "end": "20:30",
-   "kind": "play",
-   "title": "Pickleball",
-   "players": "Dan S.",
+   "title": "2 Hr Doubles",
+   "players": "Gail C.",
    "coaches": ""
   },
   {
@@ -439,8 +376,8 @@
    "start": "17:00",
    "end": "19:00",
    "kind": "play",
-   "title": "Pickleball",
-   "players": "Susan C.",
+   "title": "2 Hr Doubles",
+   "players": "Gail C.",
    "coaches": ""
   }
  ]
