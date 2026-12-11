@@ -1,92 +1,128 @@
 {
- "updated": "2026-12-10T09:04:54",
- "date": "2026-12-10",
+ "updated": "2026-12-11T07:36:58",
+ "date": "2026-12-11",
  "bookings": [
   {
    "court": "QClay #1",
-   "start": "08:00",
-   "end": "09:00",
-   "kind": "lesson",
-   "title": "Private Lesson",
-   "players": "",
-   "coaches": "EC"
-  },
-  {
-   "court": "QClay #1",
-   "start": "13:00",
-   "end": "16:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
+   "start": "10:00",
+   "end": "12:00",
+   "kind": "play",
+   "title": "Tennis",
+   "players": "Sue A.",
    "coaches": ""
   },
   {
    "court": "QClay #1",
-   "start": "16:30",
+   "start": "16:00",
    "end": "18:00",
-   "kind": "clinic",
-   "title": "Youth Clinics",
+   "kind": "maintenance",
+   "title": "Maintenance",
    "players": "",
-   "coaches": "M. Pereira"
+   "coaches": ""
   },
   {
    "court": "QClay #1",
    "start": "18:00",
-   "end": "19:30",
-   "kind": "league",
-   "title": "Adult Winter League Mixed Doubles",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #2",
-   "start": "13:00",
-   "end": "16:00",
+   "end": "20:00",
    "kind": "maintenance",
    "title": "Maintenance",
    "players": "",
    "coaches": ""
   },
   {
-   "court": "QClay #2",
-   "start": "18:00",
-   "end": "19:30",
-   "kind": "league",
-   "title": "Adult Winter League Mixed Doubles",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #3",
-   "start": "13:00",
-   "end": "16:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #3",
-   "start": "18:00",
-   "end": "19:30",
-   "kind": "league",
-   "title": "Adult Winter League Mixed Doubles",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #3",
-   "start": "19:30",
+   "court": "QClay #1",
+   "start": "20:00",
    "end": "21:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #2",
+   "start": "10:00",
+   "end": "12:00",
+   "kind": "play",
+   "title": "Tennis",
+   "players": "Judy T.",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #2",
+   "start": "16:00",
+   "end": "18:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #2",
+   "start": "18:00",
+   "end": "20:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #2",
+   "start": "20:00",
+   "end": "21:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #3",
+   "start": "09:00",
+   "end": "11:00",
    "kind": "play",
    "title": "2 Hr Doubles",
-   "players": "Mark G.",
+   "players": "Louise K.",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #3",
+   "start": "16:00",
+   "end": "18:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #3",
+   "start": "18:00",
+   "end": "20:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #3",
+   "start": "20:00",
+   "end": "21:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
    "coaches": ""
   },
   {
    "court": "QClay #4",
-   "start": "08:30",
-   "end": "10:30",
+   "start": "09:00",
+   "end": "11:00",
+   "kind": "play",
+   "title": "Tennis",
+   "players": "Carolyn M.",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #4",
+   "start": "11:00",
+   "end": "13:00",
    "kind": "play",
    "title": "2 Hr Singles",
    "players": "Johnny W., Buddy W.",
@@ -94,8 +130,8 @@
   },
   {
    "court": "QClay #4",
-   "start": "13:00",
-   "end": "16:00",
+   "start": "16:00",
+   "end": "18:00",
    "kind": "maintenance",
    "title": "Maintenance",
    "players": "",
@@ -104,25 +140,34 @@
   {
    "court": "QClay #4",
    "start": "18:00",
-   "end": "19:30",
-   "kind": "league",
-   "title": "Adult Winter League Mixed Doubles",
+   "end": "20:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
    "players": "",
    "coaches": ""
   },
   {
    "court": "QClay #4",
-   "start": "19:30",
+   "start": "20:00",
    "end": "21:00",
-   "kind": "play",
-   "title": "2 Hr Doubles",
-   "players": "Mark G.",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
    "coaches": ""
   },
   {
    "court": "QClay #5",
-   "start": "13:00",
-   "end": "16:00",
+   "start": "08:00",
+   "end": "11:00",
+   "kind": "other",
+   "title": "Adult Social Ancients and Loyals",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #5",
+   "start": "16:00",
+   "end": "18:00",
    "kind": "maintenance",
    "title": "Maintenance",
    "players": "",
@@ -131,25 +176,43 @@
   {
    "court": "QClay #5",
    "start": "18:00",
-   "end": "19:30",
-   "kind": "league",
-   "title": "Adult Winter League Mixed Doubles",
+   "end": "20:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
    "players": "",
    "coaches": ""
   },
   {
    "court": "QClay #5",
-   "start": "19:30",
+   "start": "20:00",
    "end": "21:00",
-   "kind": "play",
-   "title": "2 Hr Doubles",
-   "players": "Mark G.",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
    "coaches": ""
   },
   {
    "court": "QClay #6",
-   "start": "13:00",
-   "end": "16:00",
+   "start": "08:00",
+   "end": "11:00",
+   "kind": "other",
+   "title": "Adult Social Ancients and Loyals",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #6",
+   "start": "11:00",
+   "end": "13:00",
+   "kind": "play",
+   "title": "2 Hr Doubles",
+   "players": "John B.",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #6",
+   "start": "16:00",
+   "end": "18:00",
    "kind": "maintenance",
    "title": "Maintenance",
    "players": "",
@@ -158,19 +221,19 @@
   {
    "court": "QClay #6",
    "start": "18:00",
-   "end": "19:30",
-   "kind": "league",
-   "title": "Adult Winter League Mixed Doubles",
+   "end": "20:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
    "players": "",
    "coaches": ""
   },
   {
    "court": "QClay #6",
-   "start": "19:30",
+   "start": "20:00",
    "end": "21:00",
-   "kind": "play",
-   "title": "2 Hr Doubles",
-   "players": "Mark G.",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
    "coaches": ""
   },
   {
@@ -178,9 +241,18 @@
    "start": "08:30",
    "end": "10:00",
    "kind": "clinic",
-   "title": "Adult Drop-In Clinic Mornings",
+   "title": "RMS Drop In Clinics - Mornings",
    "players": "",
    "coaches": "M. Pereira +2"
+  },
+  {
+   "court": "QHard #7",
+   "start": "10:00",
+   "end": "12:00",
+   "kind": "clinic",
+   "title": "Homeschool Kids Clinic",
+   "players": "",
+   "coaches": "M. Pereira"
   },
   {
    "court": "QHard #7",
@@ -193,64 +265,64 @@
   },
   {
    "court": "QHard #7",
-   "start": "17:00",
-   "end": "17:30",
-   "kind": "lesson",
-   "title": "Private Lesson",
-   "players": "Nithya K.",
-   "coaches": "JG"
-  },
-  {
-   "court": "QHard #7",
    "start": "18:00",
-   "end": "19:30",
-   "kind": "clinic",
-   "title": "Clinic Two On One - 3.0",
-   "players": "Jeff G.",
-   "coaches": "JG"
+   "end": "20:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
   },
   {
    "court": "QHard #7",
-   "start": "19:30",
-   "end": "20:30",
-   "kind": "lesson",
-   "title": "Private Lesson",
+   "start": "20:00",
+   "end": "21:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
    "players": "",
-   "coaches": "SN"
-  },
-  {
-   "court": "QHard #8",
-   "start": "16:00",
-   "end": "18:00",
-   "kind": "play",
-   "title": "2 Hr Singles",
-   "players": "Austin H.",
    "coaches": ""
   },
   {
    "court": "QHard #8",
-   "start": "18:00",
-   "end": "19:30",
+   "start": "10:00",
+   "end": "12:00",
    "kind": "clinic",
-   "title": "Adult Drop-In Clinic Evening",
+   "title": "Homeschool Kids Clinic",
    "players": "",
-   "coaches": "M. Pereira +2"
+   "coaches": "M. Pereira"
+  },
+  {
+   "court": "QHard #8",
+   "start": "18:00",
+   "end": "20:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QHard #8",
+   "start": "20:00",
+   "end": "21:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
   },
   {
    "court": "QHard #9",
    "start": "08:00",
-   "end": "09:00",
+   "end": "08:30",
    "kind": "lesson",
    "title": "Private Lesson",
-   "players": "",
+   "players": "Jonah W.",
    "coaches": "I. Rocher"
   },
   {
    "court": "QHard #9",
-   "start": "09:00",
+   "start": "08:30",
    "end": "10:00",
-   "kind": "lesson",
-   "title": "Private Lesson",
+   "kind": "clinic",
+   "title": "Clinic",
    "players": "",
    "coaches": "I. Rocher"
   },
@@ -274,53 +346,71 @@
   },
   {
    "court": "QHard #9",
-   "start": "15:00",
-   "end": "16:00",
-   "kind": "lesson",
-   "title": "Private Lesson",
-   "players": "",
-   "coaches": "SN"
-  },
-  {
-   "court": "QHard #9",
-   "start": "16:30",
-   "end": "18:00",
+   "start": "12:00",
+   "end": "13:00",
    "kind": "clinic",
-   "title": "Youth Clinics",
-   "players": "",
-   "coaches": "M. Pereira"
+   "title": "Clinic",
+   "players": "Carmen S.",
+   "coaches": "I. Rocher"
   },
   {
    "court": "QHard #9",
    "start": "18:00",
    "end": "20:00",
-   "kind": "play",
-   "title": "2 Hr Singles",
-   "players": "Lacie C., Martha S.",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QHard #9",
+   "start": "20:00",
+   "end": "21:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
    "coaches": ""
   },
   {
    "court": "QHard #10",
-   "start": "16:30",
+   "start": "09:00",
+   "end": "11:00",
+   "kind": "play",
+   "title": "Tennis",
+   "players": "Louise K.",
+   "coaches": ""
+  },
+  {
+   "court": "QHard #10",
+   "start": "16:00",
    "end": "18:00",
-   "kind": "clinic",
-   "title": "Youth Clinics",
-   "players": "",
-   "coaches": "M. Pereira"
+   "kind": "play",
+   "title": "2 Hr Doubles",
+   "players": "Ginger G.",
+   "coaches": ""
   },
   {
    "court": "QHard #10",
    "start": "18:00",
    "end": "20:00",
-   "kind": "play",
-   "title": "Tennis",
-   "players": "Matthew G.",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QHard #10",
+   "start": "20:00",
+   "end": "21:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
    "coaches": ""
   },
   {
    "court": "QHard #11",
    "start": "08:00",
-   "end": "10:00",
+   "end": "11:00",
    "kind": "lesson",
    "title": "Private Lesson",
    "players": "",
@@ -328,56 +418,74 @@
   },
   {
    "court": "QHard #11",
-   "start": "16:00",
-   "end": "17:00",
-   "kind": "lesson",
-   "title": "Private Lesson",
-   "players": "",
-   "coaches": "I. Rocher"
-  },
-  {
-   "court": "QHard #11",
-   "start": "17:00",
-   "end": "18:00",
-   "kind": "lesson",
-   "title": "Private Lesson",
-   "players": "",
-   "coaches": "I. Rocher"
-  },
-  {
-   "court": "QHard #11",
    "start": "18:00",
-   "end": "19:00",
-   "kind": "lesson",
-   "title": "Private Lesson",
+   "end": "20:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
    "players": "",
-   "coaches": "I. Rocher"
+   "coaches": ""
   },
   {
    "court": "QHard #11",
-   "start": "19:00",
-   "end": "20:00",
-   "kind": "lesson",
-   "title": "Private Lesson",
+   "start": "20:00",
+   "end": "21:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
    "players": "",
-   "coaches": "I. Rocher"
+   "coaches": ""
   },
   {
    "court": "QPB #1",
-   "start": "17:00",
-   "end": "19:00",
+   "start": "09:00",
+   "end": "11:00",
    "kind": "play",
-   "title": "2 Hr Doubles",
-   "players": "Gail C.",
+   "title": "Pickleball",
+   "players": "Vikki H.",
+   "coaches": ""
+  },
+  {
+   "court": "QPB #1",
+   "start": "18:00",
+   "end": "20:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QPB #1",
+   "start": "20:00",
+   "end": "21:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
    "coaches": ""
   },
   {
    "court": "QPB #2",
-   "start": "17:00",
-   "end": "19:00",
+   "start": "09:00",
+   "end": "11:00",
    "kind": "play",
-   "title": "2 Hr Doubles",
-   "players": "Gail C.",
+   "title": "Pickleball",
+   "players": "Vikki H.",
+   "coaches": ""
+  },
+  {
+   "court": "QPB #2",
+   "start": "18:00",
+   "end": "20:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QPB #2",
+   "start": "20:00",
+   "end": "21:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
    "coaches": ""
   }
  ]
