@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:02:56",
+ "updated": "2026-12-15T16:08:53",
  "date": "2026-12-15",
  "bookings": [
   {
@@ -7,14 +7,14 @@
    "start": "10:00",
    "end": "11:30",
    "kind": "league",
-   "title": "Winter Day Women's Doubles League",
+   "title": "Women's Doubles League",
    "players": "",
    "coaches": "M. Pereira, J. Mendez"
   },
   {
    "court": "QClay #1",
    "start": "13:00",
-   "end": "16:00",
+   "end": "15:30",
    "kind": "maintenance",
    "title": "Maintenance",
    "players": "",
@@ -22,26 +22,35 @@
   },
   {
    "court": "QClay #1",
+   "start": "17:00",
+   "end": "18:00",
+   "kind": "lesson",
+   "title": "Private Lesson",
+   "players": "Suzie M.",
+   "coaches": "I. Rocher"
+  },
+  {
+   "court": "QClay #1",
    "start": "18:00",
    "end": "19:30",
    "kind": "league",
-   "title": "Winter Night Women's Doubles League",
+   "title": "Adult Winter Night League",
    "players": "",
-   "coaches": "J. Mendez"
+   "coaches": "M. Pereira, J. Mendez"
   },
   {
    "court": "QClay #2",
    "start": "10:00",
    "end": "11:30",
    "kind": "league",
-   "title": "Winter Day Women's Doubles League",
+   "title": "Women's Doubles League",
    "players": "",
    "coaches": "M. Pereira, J. Mendez"
   },
   {
    "court": "QClay #2",
    "start": "13:00",
-   "end": "16:00",
+   "end": "15:30",
    "kind": "maintenance",
    "title": "Maintenance",
    "players": "",
@@ -52,9 +61,9 @@
    "start": "18:00",
    "end": "19:30",
    "kind": "league",
-   "title": "Winter Night Women's Doubles League",
+   "title": "Adult Winter Night League",
    "players": "",
-   "coaches": "J. Mendez"
+   "coaches": "M. Pereira, J. Mendez"
   },
   {
    "court": "QClay #3",
@@ -70,14 +79,14 @@
    "start": "10:00",
    "end": "11:30",
    "kind": "league",
-   "title": "Winter Day Women's Doubles League",
+   "title": "Winter Day League Women's Doubles",
    "players": "",
    "coaches": "M. Pereira, J. Mendez"
   },
   {
    "court": "QClay #3",
    "start": "13:00",
-   "end": "16:00",
+   "end": "15:30",
    "kind": "maintenance",
    "title": "Maintenance",
    "players": "",
@@ -88,9 +97,9 @@
    "start": "18:00",
    "end": "19:30",
    "kind": "league",
-   "title": "Winter Night Women's Doubles League",
+   "title": "Adult Winter Night League",
    "players": "",
-   "coaches": "J. Mendez"
+   "coaches": "M. Pereira, J. Mendez"
   },
   {
    "court": "QClay #4",
@@ -113,7 +122,7 @@
   {
    "court": "QClay #4",
    "start": "13:00",
-   "end": "16:00",
+   "end": "15:30",
    "kind": "maintenance",
    "title": "Maintenance",
    "players": "",
@@ -124,9 +133,9 @@
    "start": "18:00",
    "end": "19:30",
    "kind": "league",
-   "title": "Winter Night Women's Doubles League",
+   "title": "Adult Winter Night League",
    "players": "",
-   "coaches": "J. Mendez"
+   "coaches": "M. Pereira, J. Mendez"
   },
   {
    "court": "QClay #5",
@@ -140,7 +149,7 @@
   {
    "court": "QClay #5",
    "start": "13:00",
-   "end": "16:00",
+   "end": "15:30",
    "kind": "maintenance",
    "title": "Maintenance",
    "players": "",
@@ -151,9 +160,9 @@
    "start": "18:00",
    "end": "19:30",
    "kind": "league",
-   "title": "Winter Night Women's Doubles League",
+   "title": "Adult Winter Night League",
    "players": "",
-   "coaches": "J. Mendez"
+   "coaches": "M. Pereira, J. Mendez"
   },
   {
    "court": "QClay #6",
@@ -167,7 +176,7 @@
   {
    "court": "QClay #6",
    "start": "13:00",
-   "end": "16:00",
+   "end": "15:30",
    "kind": "maintenance",
    "title": "Maintenance",
    "players": "",
@@ -178,16 +187,16 @@
    "start": "18:00",
    "end": "19:30",
    "kind": "league",
-   "title": "Winter Night Women's Doubles League",
+   "title": "Adult Winter Night League",
    "players": "",
-   "coaches": "J. Mendez"
+   "coaches": "M. Pereira, J. Mendez"
   },
   {
    "court": "QHard #7",
    "start": "08:30",
    "end": "10:00",
    "kind": "clinic",
-   "title": "RMS Drop In Clinics - Mornings",
+   "title": "RMS Drop-in Clinics - Mornings",
    "players": "",
    "coaches": "M. Pereira +2"
   },
@@ -196,7 +205,7 @@
    "start": "10:00",
    "end": "11:30",
    "kind": "league",
-   "title": "Winter Day Women's Doubles League",
+   "title": "Women's Doubles League",
    "players": "",
    "coaches": "M. Pereira, J. Mendez"
   },
@@ -223,7 +232,7 @@
    "start": "10:00",
    "end": "11:30",
    "kind": "league",
-   "title": "Winter Day Women's Doubles League",
+   "title": "Women's Doubles League",
    "players": "",
    "coaches": "M. Pereira, J. Mendez"
   },
@@ -241,7 +250,7 @@
    "start": "18:00",
    "end": "19:30",
    "kind": "clinic",
-   "title": "RMS Drop-In Clinics Evening",
+   "title": "RMS Drop-in Clinics Evening",
    "players": "",
    "coaches": "M. Pereira +2"
   },
@@ -295,16 +304,16 @@
    "start": "18:00",
    "end": "19:30",
    "kind": "league",
-   "title": "Winter Night Women's Doubles League",
+   "title": "Adult Winter Night League",
    "players": "",
-   "coaches": "J. Mendez"
+   "coaches": "M. Pereira, J. Mendez"
   },
   {
    "court": "QHard #10",
    "start": "10:00",
    "end": "11:30",
    "kind": "league",
-   "title": "Winter Day Women's Doubles League",
+   "title": "Winter Day League Women's Doubles",
    "players": "",
    "coaches": "M. Pereira, J. Mendez"
   },
@@ -331,9 +340,9 @@
    "start": "18:00",
    "end": "19:30",
    "kind": "league",
-   "title": "Winter Night Women's Doubles League",
+   "title": "Adult Winter Night League",
    "players": "",
-   "coaches": "J. Mendez"
+   "coaches": "M. Pereira, J. Mendez"
   },
   {
    "court": "QHard #11",
@@ -357,15 +366,6 @@
    "court": "QHard #11",
    "start": "16:00",
    "end": "17:00",
-   "kind": "lesson",
-   "title": "Private Lesson",
-   "players": "",
-   "coaches": "I. Rocher"
-  },
-  {
-   "court": "QHard #11",
-   "start": "17:00",
-   "end": "18:00",
    "kind": "lesson",
    "title": "Private Lesson",
    "players": "",
