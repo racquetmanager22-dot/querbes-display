@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T08:35:23",
- "date": "2026-12-16",
+ "updated": "2026-12-21T07:53:24",
+ "date": "2026-12-21",
  "bookings": [
   {
    "court": "QClay #1",
@@ -8,7 +8,7 @@
    "end": "11:00",
    "kind": "play",
    "title": "Tennis",
-   "players": "Brook M.",
+   "players": "Judy T.",
    "coaches": ""
   },
   {
@@ -24,18 +24,18 @@
    "court": "QClay #1",
    "start": "18:00",
    "end": "19:30",
-   "kind": "league",
-   "title": "Adult Social Winter League",
-   "players": "",
-   "coaches": "J. Mendez"
-  },
-  {
-   "court": "QClay #2",
-   "start": "10:00",
-   "end": "12:00",
    "kind": "play",
-   "title": "2 Hr Singles",
-   "players": "Dana M., Milt A.",
+   "title": "2 Hr Doubles",
+   "players": "Bill S.",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #2",
+   "start": "09:00",
+   "end": "11:00",
+   "kind": "play",
+   "title": "Tennis",
+   "players": "Gloria S.",
    "coaches": ""
   },
   {
@@ -51,10 +51,19 @@
    "court": "QClay #2",
    "start": "18:00",
    "end": "19:30",
-   "kind": "league",
-   "title": "Adult Social Winter League",
-   "players": "",
-   "coaches": "J. Mendez"
+   "kind": "play",
+   "title": "2 Hr Doubles",
+   "players": "Bill S.",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #3",
+   "start": "09:00",
+   "end": "11:00",
+   "kind": "play",
+   "title": "Tennis",
+   "players": "Gloria S.",
+   "coaches": ""
   },
   {
    "court": "QClay #3",
@@ -69,10 +78,10 @@
    "court": "QClay #3",
    "start": "18:00",
    "end": "19:30",
-   "kind": "league",
-   "title": "Adult Social Winter League",
-   "players": "",
-   "coaches": "J. Mendez"
+   "kind": "play",
+   "title": "2 Hr Doubles",
+   "players": "Bill S.",
+   "coaches": ""
   },
   {
    "court": "QClay #4",
@@ -95,11 +104,11 @@
   {
    "court": "QClay #4",
    "start": "18:00",
-   "end": "19:30",
-   "kind": "league",
-   "title": "Adult Social Winter League",
-   "players": "",
-   "coaches": "J. Mendez"
+   "end": "20:00",
+   "kind": "play",
+   "title": "Tennis",
+   "players": "Holli G.",
+   "coaches": ""
   },
   {
    "court": "QClay #5",
@@ -122,11 +131,11 @@
   {
    "court": "QClay #5",
    "start": "18:00",
-   "end": "19:30",
-   "kind": "league",
-   "title": "Adult Social Winter League",
-   "players": "",
-   "coaches": "J. Mendez"
+   "end": "20:00",
+   "kind": "play",
+   "title": "Tennis",
+   "players": "Holli G.",
+   "coaches": ""
   },
   {
    "court": "QClay #6",
@@ -148,38 +157,56 @@
   },
   {
    "court": "QClay #6",
-   "start": "18:00",
-   "end": "19:30",
-   "kind": "league",
-   "title": "Adult Social Winter League",
+   "start": "16:00",
+   "end": "17:00",
+   "kind": "lesson",
+   "title": "Private Lesson",
    "players": "",
-   "coaches": "J. Mendez"
+   "coaches": "J. Jimmenez"
+  },
+  {
+   "court": "QClay #6",
+   "start": "18:00",
+   "end": "20:00",
+   "kind": "play",
+   "title": "Tennis",
+   "players": "Holli G.",
+   "coaches": ""
   },
   {
    "court": "QHard #7",
    "start": "08:30",
    "end": "10:00",
    "kind": "clinic",
-   "title": "RMS Drop In Clinics - Mornings",
+   "title": "Adult Clinic RMS Drop In Clinics - Mornings",
    "players": "",
-   "coaches": "M. Pereira +2"
+   "coaches": "M. Pereira, J. Mendez"
   },
   {
    "court": "QHard #7",
-   "start": "14:30",
-   "end": "15:00",
+   "start": "10:00",
+   "end": "11:00",
    "kind": "play",
-   "title": "Tennis",
-   "players": "Joshua K., William C.",
+   "title": "Tennis Homeschool",
+   "players": "",
    "coaches": ""
   },
   {
    "court": "QHard #7",
-   "start": "18:00",
-   "end": "20:00",
+   "start": "17:00",
+   "end": "18:00",
+   "kind": "lesson",
+   "title": "Private Lesson",
+   "players": "",
+   "coaches": "SN"
+  },
+  {
+   "court": "QHard #8",
+   "start": "08:30",
+   "end": "11:30",
    "kind": "play",
-   "title": "2 Hr Singles",
-   "players": "Austin H.",
+   "title": "Tennis",
+   "players": "Bob B.",
    "coaches": ""
   },
   {
@@ -187,63 +214,18 @@
    "start": "18:00",
    "end": "19:30",
    "kind": "clinic",
-   "title": "RMS Drop-in Clinics Evening",
+   "title": "Adult Clinic RMS Drop-In Clinics Evening",
    "players": "",
-   "coaches": "M. Pereira +2"
-  },
-  {
-   "court": "QHard #9",
-   "start": "08:00",
-   "end": "09:00",
-   "kind": "lesson",
-   "title": "Private Lesson",
-   "players": "",
-   "coaches": "I. Rocher"
-  },
-  {
-   "court": "QHard #9",
-   "start": "09:00",
-   "end": "10:00",
-   "kind": "lesson",
-   "title": "Private Lesson",
-   "players": "",
-   "coaches": "I. Rocher"
+   "coaches": "M. Pereira, J. Mendez"
   },
   {
    "court": "QHard #9",
    "start": "10:00",
-   "end": "11:00",
-   "kind": "lesson",
-   "title": "Private Lesson",
-   "players": "",
-   "coaches": "I. Rocher"
-  },
-  {
-   "court": "QHard #9",
-   "start": "11:00",
    "end": "12:00",
-   "kind": "lesson",
-   "title": "Private Lesson",
-   "players": "",
-   "coaches": "I. Rocher"
-  },
-  {
-   "court": "QHard #9",
-   "start": "16:00",
-   "end": "18:00",
-   "kind": "other",
-   "title": "Perm Booking",
-   "players": "Michael P.",
+   "kind": "play",
+   "title": "Tennis",
+   "players": "E'Neal S.",
    "coaches": ""
-  },
-  {
-   "court": "QHard #9",
-   "start": "18:00",
-   "end": "19:30",
-   "kind": "league",
-   "title": "Adult Social Winter League",
-   "players": "",
-   "coaches": "J. Mendez"
   },
   {
    "court": "QHard #10",
@@ -256,21 +238,12 @@
   },
   {
    "court": "QHard #10",
-   "start": "16:00",
-   "end": "18:00",
-   "kind": "other",
-   "title": "Perm Booking",
-   "players": "Michael P.",
+   "start": "16:30",
+   "end": "18:30",
+   "kind": "play",
+   "title": "2 Hr Doubles",
+   "players": "Ginger G.",
    "coaches": ""
-  },
-  {
-   "court": "QHard #10",
-   "start": "18:00",
-   "end": "19:30",
-   "kind": "league",
-   "title": "Adult Social Winter League",
-   "players": "",
-   "coaches": "J. Mendez"
   },
   {
    "court": "QHard #11",
@@ -282,66 +255,21 @@
    "coaches": "J. Jimmenez"
   },
   {
-   "court": "QHard #11",
-   "start": "16:00",
-   "end": "17:00",
-   "kind": "lesson",
-   "title": "Private Lesson",
-   "players": "",
-   "coaches": "I. Rocher"
-  },
-  {
-   "court": "QHard #11",
-   "start": "17:00",
-   "end": "18:00",
-   "kind": "lesson",
-   "title": "Private Lesson",
-   "players": "",
-   "coaches": "I. Rocher"
-  },
-  {
-   "court": "QHard #11",
-   "start": "18:00",
-   "end": "19:00",
-   "kind": "lesson",
-   "title": "Private Lesson",
-   "players": "",
-   "coaches": "I. Rocher"
-  },
-  {
-   "court": "QHard #11",
-   "start": "19:00",
-   "end": "20:00",
-   "kind": "lesson",
-   "title": "Private Lesson",
-   "players": "",
-   "coaches": "I. Rocher"
-  },
-  {
    "court": "QPB #1",
-   "start": "08:30",
-   "end": "10:30",
+   "start": "09:00",
+   "end": "11:00",
    "kind": "play",
    "title": "Pickleball",
-   "players": "Susan C.",
-   "coaches": ""
-  },
-  {
-   "court": "QPB #1",
-   "start": "17:30",
-   "end": "19:30",
-   "kind": "play",
-   "title": "2 Hr Doubles",
-   "players": "Roger C.",
+   "players": "Clifton H.",
    "coaches": ""
   },
   {
    "court": "QPB #2",
-   "start": "08:30",
-   "end": "10:30",
+   "start": "09:00",
+   "end": "11:00",
    "kind": "play",
    "title": "Pickleball",
-   "players": "Susan C.",
+   "players": "Clifton H.",
    "coaches": ""
   }
  ]
