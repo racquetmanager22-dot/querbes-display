@@ -1,11 +1,20 @@
 {
- "updated": "2026-12-27T09:13:47",
- "date": "2026-12-27",
+ "updated": "2026-12-28T12:58:22",
+ "date": "2026-12-28",
  "bookings": [
   {
    "court": "QClay #1",
    "start": "09:00",
-   "end": "10:00",
+   "end": "11:00",
+   "kind": "play",
+   "title": "Tennis",
+   "players": "Judy T.",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #1",
+   "start": "13:00",
+   "end": "16:00",
    "kind": "maintenance",
    "title": "Maintenance",
    "players": "",
@@ -13,143 +22,116 @@
   },
   {
    "court": "QClay #1",
-   "start": "10:00",
-   "end": "12:00",
+   "start": "18:00",
+   "end": "19:30",
+   "kind": "play",
+   "title": "2 Hr Doubles",
+   "players": "Bill S.",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #2",
+   "start": "09:00",
+   "end": "11:00",
+   "kind": "play",
+   "title": "Tennis",
+   "players": "Gloria S.",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #2",
+   "start": "13:00",
+   "end": "16:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #2",
+   "start": "18:00",
+   "end": "19:30",
+   "kind": "play",
+   "title": "2 Hr Doubles",
+   "players": "Bill S.",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #3",
+   "start": "09:00",
+   "end": "11:00",
+   "kind": "play",
+   "title": "Tennis",
+   "players": "Gloria S.",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #3",
+   "start": "13:00",
+   "end": "16:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #3",
+   "start": "18:00",
+   "end": "19:30",
+   "kind": "play",
+   "title": "2 Hr Doubles",
+   "players": "Bill S.",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #4",
+   "start": "09:00",
+   "end": "11:00",
+   "kind": "play",
+   "title": "Tennis",
+   "players": "Valerie B.",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #4",
+   "start": "11:00",
+   "end": "13:00",
+   "kind": "play",
+   "title": "2 Hr Singles",
+   "players": "Johnny W., Buddy W.",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #4",
+   "start": "13:00",
+   "end": "16:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #4",
+   "start": "18:00",
+   "end": "19:30",
    "kind": "play",
    "title": "2 Hr Doubles",
    "players": "Brooke S.",
    "coaches": ""
   },
   {
-   "court": "QClay #1",
-   "start": "16:00",
-   "end": "17:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #1",
-   "start": "17:00",
-   "end": "20:00",
+   "court": "QClay #5",
+   "start": "08:00",
+   "end": "11:00",
    "kind": "other",
-   "title": "Summer Hours",
+   "title": "Adult Social Ancients and Loyals",
    "players": "",
    "coaches": ""
   },
   {
-   "court": "QClay #1",
-   "start": "20:00",
-   "end": "21:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #2",
-   "start": "09:00",
-   "end": "10:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #2",
-   "start": "16:00",
-   "end": "17:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #2",
-   "start": "17:00",
-   "end": "20:00",
-   "kind": "other",
-   "title": "Summer Hours",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #2",
-   "start": "20:00",
-   "end": "21:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #3",
-   "start": "09:00",
-   "end": "10:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #3",
-   "start": "16:00",
-   "end": "17:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #3",
-   "start": "17:00",
-   "end": "20:00",
-   "kind": "other",
-   "title": "Summer Hours",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #3",
-   "start": "20:00",
-   "end": "21:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #4",
-   "start": "09:00",
-   "end": "10:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #4",
-   "start": "16:00",
-   "end": "17:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #4",
-   "start": "17:00",
-   "end": "20:00",
-   "kind": "other",
-   "title": "Summer Hours",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #4",
-   "start": "20:00",
-   "end": "21:00",
+   "court": "QClay #5",
+   "start": "13:00",
+   "end": "16:00",
    "kind": "maintenance",
    "title": "Maintenance",
    "players": "",
@@ -157,44 +139,26 @@
   },
   {
    "court": "QClay #5",
-   "start": "09:00",
-   "end": "10:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
+   "start": "18:00",
+   "end": "19:30",
+   "kind": "play",
+   "title": "2 Hr Doubles",
+   "players": "Brooke S.",
    "coaches": ""
   },
   {
-   "court": "QClay #5",
-   "start": "16:00",
-   "end": "17:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #5",
-   "start": "17:00",
-   "end": "20:00",
+   "court": "QClay #6",
+   "start": "08:00",
+   "end": "11:00",
    "kind": "other",
-   "title": "Summer Hours",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #5",
-   "start": "20:00",
-   "end": "21:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
+   "title": "Adult Social Ancients and Loyals",
    "players": "",
    "coaches": ""
   },
   {
    "court": "QClay #6",
-   "start": "09:00",
-   "end": "10:00",
+   "start": "13:00",
+   "end": "16:00",
    "kind": "maintenance",
    "title": "Maintenance",
    "players": "",
@@ -204,145 +168,46 @@
    "court": "QClay #6",
    "start": "16:00",
    "end": "17:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
+   "kind": "lesson",
+   "title": "Private Lesson",
    "players": "",
-   "coaches": ""
+   "coaches": "J. Jimmenez"
   },
   {
    "court": "QClay #6",
-   "start": "17:00",
-   "end": "20:00",
-   "kind": "other",
-   "title": "Summer Hours",
-   "players": "",
+   "start": "18:00",
+   "end": "19:30",
+   "kind": "play",
+   "title": "Tennis",
+   "players": "Holli G.",
    "coaches": ""
   },
   {
-   "court": "QClay #6",
-   "start": "20:00",
-   "end": "21:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
+   "court": "QHard #7",
+   "start": "08:30",
+   "end": "10:00",
+   "kind": "clinic",
+   "title": "RMS Drop In Clinics - Mornings",
    "players": "",
    "coaches": ""
   },
   {
    "court": "QHard #7",
-   "start": "09:00",
-   "end": "10:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
+   "start": "10:00",
+   "end": "11:00",
+   "kind": "clinic",
+   "title": "Clinic Home School",
    "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QHard #7",
-   "start": "16:00",
-   "end": "17:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QHard #7",
-   "start": "17:00",
-   "end": "20:00",
-   "kind": "other",
-   "title": "Summer Hours",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QHard #7",
-   "start": "20:00",
-   "end": "21:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
+   "coaches": "J. Mendez"
   },
   {
    "court": "QHard #8",
-   "start": "09:00",
-   "end": "10:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
+   "start": "18:00",
+   "end": "19:30",
+   "kind": "clinic",
+   "title": "RMS Drop-In Clinics Evening",
    "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QHard #8",
-   "start": "16:00",
-   "end": "17:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QHard #8",
-   "start": "17:00",
-   "end": "20:00",
-   "kind": "other",
-   "title": "Summer Hours",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QHard #8",
-   "start": "20:00",
-   "end": "21:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QHard #9",
-   "start": "09:00",
-   "end": "10:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QHard #9",
-   "start": "16:00",
-   "end": "17:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QHard #9",
-   "start": "17:00",
-   "end": "20:00",
-   "kind": "other",
-   "title": "Summer Hours",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QHard #9",
-   "start": "20:00",
-   "end": "21:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QHard #10",
-   "start": "09:00",
-   "end": "10:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
+   "coaches": "M. Pereira, J. Mendez"
   },
   {
    "court": "QHard #10",
@@ -350,151 +215,34 @@
    "end": "11:30",
    "kind": "lesson",
    "title": "Private Lesson",
-   "players": "Mary H.",
+   "players": "Jeff G.",
    "coaches": "JG"
   },
   {
-   "court": "QHard #10",
-   "start": "14:00",
-   "end": "16:00",
+   "court": "QPB #1",
+   "start": "09:00",
+   "end": "11:00",
    "kind": "play",
-   "title": "2 Hr Doubles",
-   "players": "Ginger G.",
-   "coaches": ""
-  },
-  {
-   "court": "QHard #10",
-   "start": "16:00",
-   "end": "17:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QHard #10",
-   "start": "17:00",
-   "end": "20:00",
-   "kind": "other",
-   "title": "Summer Hours",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QHard #10",
-   "start": "20:00",
-   "end": "21:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QHard #11",
-   "start": "09:00",
-   "end": "10:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QHard #11",
-   "start": "16:00",
-   "end": "17:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QHard #11",
-   "start": "17:00",
-   "end": "20:00",
-   "kind": "other",
-   "title": "Summer Hours",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QHard #11",
-   "start": "20:00",
-   "end": "21:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
+   "title": "Pickleball",
+   "players": "Clifton H.",
    "coaches": ""
   },
   {
    "court": "QPB #1",
-   "start": "09:00",
-   "end": "10:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QPB #1",
-   "start": "16:00",
-   "end": "17:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QPB #1",
-   "start": "17:00",
-   "end": "20:00",
-   "kind": "other",
-   "title": "Summer Hours",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QPB #1",
-   "start": "20:00",
-   "end": "21:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
+   "start": "13:30",
+   "end": "15:30",
+   "kind": "play",
+   "title": "Pickleball",
+   "players": "Michelle S., Richard S.",
    "coaches": ""
   },
   {
    "court": "QPB #2",
    "start": "09:00",
-   "end": "10:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QPB #2",
-   "start": "16:00",
-   "end": "17:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QPB #2",
-   "start": "17:00",
-   "end": "20:00",
-   "kind": "other",
-   "title": "Summer Hours",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QPB #2",
-   "start": "20:00",
-   "end": "21:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
+   "end": "11:00",
+   "kind": "play",
+   "title": "Pickleball",
+   "players": "Clifton H.",
    "coaches": ""
   }
  ]
