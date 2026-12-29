@@ -1,104 +1,77 @@
 {
- "updated": "2026-12-28T12:58:22",
- "date": "2026-12-28",
+ "updated": "2026-12-29T08:17:21",
+ "date": "2026-12-29",
  "bookings": [
   {
    "court": "QClay #1",
-   "start": "09:00",
-   "end": "11:00",
-   "kind": "play",
-   "title": "Tennis",
-   "players": "Judy T.",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #1",
-   "start": "13:00",
-   "end": "16:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #1",
-   "start": "18:00",
-   "end": "19:30",
-   "kind": "play",
-   "title": "2 Hr Doubles",
-   "players": "Bill S.",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #2",
-   "start": "09:00",
-   "end": "11:00",
-   "kind": "play",
-   "title": "Tennis",
-   "players": "Gloria S.",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #2",
-   "start": "13:00",
-   "end": "16:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #2",
-   "start": "18:00",
-   "end": "19:30",
-   "kind": "play",
-   "title": "2 Hr Doubles",
-   "players": "Bill S.",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #3",
-   "start": "09:00",
-   "end": "11:00",
-   "kind": "play",
-   "title": "Tennis",
-   "players": "Gloria S.",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #3",
-   "start": "13:00",
-   "end": "16:00",
-   "kind": "maintenance",
-   "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #3",
-   "start": "18:00",
-   "end": "19:30",
-   "kind": "play",
-   "title": "2 Hr Doubles",
-   "players": "Bill S.",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #4",
-   "start": "09:00",
-   "end": "11:00",
-   "kind": "play",
-   "title": "Tennis",
-   "players": "Valerie B.",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #4",
    "start": "11:00",
-   "end": "13:00",
+   "end": "12:30",
+   "kind": "play",
+   "title": "Tennis",
+   "players": "Rachal B.",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #1",
+   "start": "13:00",
+   "end": "16:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #2",
+   "start": "09:00",
+   "end": "11:00",
+   "kind": "play",
+   "title": "2 Hr Doubles",
+   "players": "Fred L.",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #2",
+   "start": "13:00",
+   "end": "16:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #2",
+   "start": "18:00",
+   "end": "19:30",
+   "kind": "play",
+   "title": "2 Hr Doubles",
+   "players": "Debbie A.",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #3",
+   "start": "13:00",
+   "end": "16:00",
+   "kind": "maintenance",
+   "title": "Maintenance",
+   "players": "",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #3",
+   "start": "18:00",
+   "end": "19:30",
+   "kind": "play",
+   "title": "2 Hr Doubles",
+   "players": "Debbie A.",
+   "coaches": ""
+  },
+  {
+   "court": "QClay #4",
+   "start": "09:00",
+   "end": "11:00",
    "kind": "play",
    "title": "2 Hr Singles",
-   "players": "Johnny W., Buddy W.",
+   "players": "Johnny W.",
    "coaches": ""
   },
   {
@@ -111,47 +84,11 @@
    "coaches": ""
   },
   {
-   "court": "QClay #4",
-   "start": "18:00",
-   "end": "19:30",
-   "kind": "play",
-   "title": "2 Hr Doubles",
-   "players": "Brooke S.",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #5",
-   "start": "08:00",
-   "end": "11:00",
-   "kind": "other",
-   "title": "Adult Social Ancients and Loyals",
-   "players": "",
-   "coaches": ""
-  },
-  {
    "court": "QClay #5",
    "start": "13:00",
    "end": "16:00",
    "kind": "maintenance",
    "title": "Maintenance",
-   "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #5",
-   "start": "18:00",
-   "end": "19:30",
-   "kind": "play",
-   "title": "2 Hr Doubles",
-   "players": "Brooke S.",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #6",
-   "start": "08:00",
-   "end": "11:00",
-   "kind": "other",
-   "title": "Adult Social Ancients and Loyals",
    "players": "",
    "coaches": ""
   },
@@ -162,24 +99,6 @@
    "kind": "maintenance",
    "title": "Maintenance",
    "players": "",
-   "coaches": ""
-  },
-  {
-   "court": "QClay #6",
-   "start": "16:00",
-   "end": "17:00",
-   "kind": "lesson",
-   "title": "Private Lesson",
-   "players": "",
-   "coaches": "J. Jimmenez"
-  },
-  {
-   "court": "QClay #6",
-   "start": "18:00",
-   "end": "19:30",
-   "kind": "play",
-   "title": "Tennis",
-   "players": "Holli G.",
    "coaches": ""
   },
   {
@@ -189,16 +108,16 @@
    "kind": "clinic",
    "title": "RMS Drop In Clinics - Mornings",
    "players": "",
-   "coaches": ""
+   "coaches": "M. Pereira, J. Mendez"
   },
   {
-   "court": "QHard #7",
-   "start": "10:00",
-   "end": "11:00",
-   "kind": "clinic",
-   "title": "Clinic Home School",
+   "court": "QHard #8",
+   "start": "16:00",
+   "end": "18:00",
+   "kind": "lesson",
+   "title": "Private Lesson",
    "players": "",
-   "coaches": "J. Mendez"
+   "coaches": "J. Jimmenez"
   },
   {
    "court": "QHard #8",
@@ -210,39 +129,48 @@
    "coaches": "M. Pereira, J. Mendez"
   },
   {
-   "court": "QHard #10",
-   "start": "10:00",
-   "end": "11:30",
-   "kind": "lesson",
-   "title": "Private Lesson",
-   "players": "Jeff G.",
-   "coaches": "JG"
+   "court": "QHard #9",
+   "start": "17:30",
+   "end": "19:30",
+   "kind": "play",
+   "title": "Tennis",
+   "players": "Lora S.",
+   "coaches": ""
   },
   {
-   "court": "QPB #1",
-   "start": "09:00",
-   "end": "11:00",
+   "court": "QHard #10",
+   "start": "17:30",
+   "end": "19:30",
    "kind": "play",
-   "title": "Pickleball",
-   "players": "Clifton H.",
+   "title": "2 Hr Doubles",
+   "players": "Ginger G.",
+   "coaches": ""
+  },
+  {
+   "court": "QHard #11",
+   "start": "18:00",
+   "end": "20:00",
+   "kind": "play",
+   "title": "2 Hr Singles",
+   "players": "Austin H.",
    "coaches": ""
   },
   {
    "court": "QPB #1",
-   "start": "13:30",
-   "end": "15:30",
+   "start": "17:00",
+   "end": "19:00",
    "kind": "play",
    "title": "Pickleball",
-   "players": "Michelle S., Richard S.",
+   "players": "Susan C.",
    "coaches": ""
   },
   {
    "court": "QPB #2",
-   "start": "09:00",
-   "end": "11:00",
+   "start": "17:00",
+   "end": "19:00",
    "kind": "play",
    "title": "Pickleball",
-   "players": "Clifton H.",
+   "players": "Susan C.",
    "coaches": ""
   }
  ]
